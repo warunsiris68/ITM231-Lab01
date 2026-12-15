@@ -34,15 +34,16 @@
 
 ## ปัญหาที่ 1 ส่องคำร้องขอ
 
-**เว็บไซต์ที่ใช้:** [ชื่อเว็บไซต์] — <https://...>
+**เว็บไซต์ที่ใช้:** [ชื่อเว็บไซต์] — <https://shopee.co.th/shop/58418206?mmp_pid=an_15300490356&uls_trackid=579mglo100h6&utm_campaign=id_51wH1eAa625&utm_content=121226----&utm_medium=affiliates&utm_source=an_15300490356&utm_term=fy63vpwditqv&gad_source=1&gad_campaignid=23045309932&gbraid=0AAAABBhpBCSwTwNX6x5O9S0lcx6--iOmW&gclid=Cj0KCQiAxP7YBhDGARIsAGY43cM4Mvk3ZQlDL7587J_AYswDSPjXvHMUTbbkNqdl7mq4Ey6r6Q37sXEaAoYSEALw_wcB>
 
 ### 1.1 คำร้องขอที่บันทึกจาก DevTools (แท็บ Network)
 
 | ลำดับ | ชื่อไฟล์ | เมท็อด | รหัสสถานะ | ประเภท |
 |:-----:|----------|:------:|:---------:|--------|
-| 1     | https://www.youtube.com/?sttick=0      | get   | 200     | 	document   |
-| 2     | https://accounts.youtube.com/RotateCookiesPage?origin=https://www.youtube.com&yt_pid=1     | get    | 200       | document   |
-| 3     | https://tpc.googlesyndication.com/sodar/5k7CCto5.html   |get | 200       | document   |
+| 1     | 
+https://shopee.co.th/shop/58418206?mmp_pid=an_15300490356&uls_trackid=579mglo100h6&utm_campaign=id_51wH1eAa625&utm_content=121226----&utm_medium=affiliates&utm_source=an_15300490356&utm_term=fy63vpwditqv&gad_source=1&gad_campaignid=23045309932&gbraid=0AAAABBhpBCSwTwNX6x5O9S0lcx6--iOmW&gclid=Cj0KCQiAxP7YBhDGARIsAGY43cM4Mvk3ZQlDL7587J_AYswDSPjXvHMUTbbkNqdl7mq4Ey6r6Q37sXEaAoYSEALw_wcB     | get   | 200     | 	document   |
+| 2     | https://www.facebook.com/tr/    | get    | 200       | document   |
+| 3     | https://www.facebook.com/tr/    |get | 200       | document   |
 
 <!-- ประเภท: HTML / CSS / รูป / JS · :---: คือจัดกึ่งกลาง ---: ชิดขวา :--- ชิดซ้าย -->
 
@@ -51,7 +52,7 @@
 ### 1.2 เปิด URL ที่ไม่มีอยู่จริง
 
 - URL ที่ลองเปิด: `
-https://rr2---sn-4g5ednz7.googlevideo.com/videoplayback?expire=6955981650&ei=D4IUPulYgPZZ_yV3c0n9gxK&ip=18.22.88.28&id=o-AFHG9A5oBLb0Hv7cwa4CgEGIwtfCLGFStZ3kHSjn9mroO&itag=18&source=youtube&requiressl=yes&mh=X6&mm=893%2C52379%2C73188&mn=JLBTi%2CJCmO5%2C1cjg6&ms=JLBTi%2CJCmO5%2C1cjg6&mv=o&mvi=1&pl=59&initcwndbps=6042742&siu=1&spc=JuOikABI-v16DZemtu1fPcDu6IKt-wqE6fPWYHrGDIdE&vprv=1&svpuc=1&mime=video%2Fmp4&ns=7TAHoTVY2WaOlhSoNx6U74e5&cnr=59&ratebypass=yes&dur=70672657&lmt=7111729790844350&mt=6955981650&fvip=3&c=WEB&txp=6042742&n=ftytWTfQFzJ8SZT_&sparams=expire%2Cei%2Cip%2Cid%2Citag%2Csource%2Crequiressl%2Csiu%2Cspc%2Cvprv%2Csvpuc%2Cmime%2Cns%2Ccnr%2Cratebypass%2Cdur%2Clmt&sig=3juoU3N-ZV9t0lIWpJ6P996XumlTtXru3Pas6rmCvlAIHRuPqSKw5DSEmXk6B5iLlbYUPD_WCBypEjuIcucrIiO7bJa2QBZ-Oa4pOigVCt-a&lsparams=mh%2Cmm%2Cmn%2Cms%2Cmv%2Cmvi%2Cpl%2Cinitcwndbps&lsig=3juoU3N-ZV9t0lIWpJ6P996XumlTtXru3Pas6rmCvlAIHRuPqSKw5DSEmXk6B5iLlbYUPD_WCBypEjuIcucrIiO7bJa2QBZ-Oa4pOigVCt-a`
+https://shopee.co.th/product/0/this-page-does-not-exist-404
 - รหัสสถานะที่ได้: **403 Forbidden**
 - ความหมาย: เว็บบราวเชอร์มีปัญหาหรือไม่มีเว็บนี้อยู่จริง
 
@@ -59,7 +60,7 @@ https://rr2---sn-4g5ednz7.googlevideo.com/videoplayback?expire=6955981650&ei=D4I
 
 **คำตอบ:** post
 
-**เหตุผล:** ส่งข้อมูลคำสั่งซื้อใหม่ไป เพื่อบันทึกคำสั่งซื้อ
+**เหตุผล:** การยืนยันคำสั่งซื้อเป็นการสร้างข้อมูลคำสั่งซื้อใหม่
 
 ### 1.4 จัดงาน 4 อย่างเข้าสถาปัตยกรรม 3 ชั้น
 
@@ -67,8 +68,8 @@ https://rr2---sn-4g5ednz7.googlevideo.com/videoplayback?expire=6955981650&ei=D4I
 |-----|-----------------------------------|--------------|
 | แสดงรูปสินค้า          | นำเสนอ | ให้ลูกค้าเห็น|
 | คำนวณค่าจัดส่ง         | ประมวลผล |ให้เห็นจำนวนจริง |
-| เก็บประวัติการสั่งซื้อ       | ข้อมูล | เก็บข้อมูลการซื้อไว้|
-| ตรวจสต็อก              | ประมวลผล | เช็คสินค้าว่าพอมั้ย|
+| เก็บประวัติการสั่งซื้อ       | ข้อมูล | เพื่อดูประวัติสั่งซื้อ|
+| ตรวจสต็อก              | ประมวลผล | ดูจำนวนที่ถุกต้อง|
 
 ---
 
@@ -76,7 +77,7 @@ https://rr2---sn-4g5ednz7.googlevideo.com/videoplayback?expire=6955981650&ei=D4I
 
 ### 2.1 ทำไมลูกค้าจึงแก้ราคาได้
 
-เพราะ ระบบไม่ตรวจสอบทั้งฝั่งแม่ข่ายและลูกข่าย
+เพราะระบบไม่ตรวจสอบทั้งฝั่งแม่ข่ายและเพราะหน้าเว็บส่งตัวเลขราคาจากเครื่องลูกค้าไปให้เซิร์ฟเวอร์โดยตรงและฝั่งเซิร์ฟเวอร์ก็เชื่อตัวเลขนั้นทันทีโดยไม่เช็กกับราคาจริงในระบบลูกค้า จึงแอบแก้ตัวเลขราคาบนหน้าเว็บก่อนกดสั่งซื้อได้ลูกข่าย
 
 ### 2.2 งาน 6 อย่างควรอยู่ฝั่งใด
 
@@ -99,7 +100,7 @@ https://rr2---sn-4g5ednz7.googlevideo.com/videoplayback?expire=6955981650&ei=D4I
 
 ### 2.4 ส่วนที่ใช้ PHP
 
-ใช้ php ตรวจสอบราคา คำนวณเงิน ตรวจสต็อก และบันทึกคำสั่งซื้อลงฐานข้อมูล
+ใช้ PHP ฝั่งเซิร์ฟเวอร์รับคำสั่งซื้อ ตรวจสอบรหัสสินค้าและสำนวน ดึงราคาจริงจากฐานข้อมูล คำนวณยอด และปันทึกคำสั่งซื้อโดยไม่เชื่อราคาที่ส่งมาจากหน้าเว็บ เพราะผู้ใช้สามารถแก้ข้อมูลฝั่งลูกข่ายได้ ส่วนหน้าเว็บใช้แสดงสินค้าและผลสัพธ์ให้ลูกค้าเห็น
 
 ---
 
