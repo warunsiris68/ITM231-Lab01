@@ -115,7 +115,7 @@ https://shopee.co.th/product/0/this-page-does-not-exist-404
 | รุ่น PHP (จาก info.php)         | 8.2.12 |
 | pdo_mysql                        | เปิด|
 | mbstring                         | เปิด|
-| ลบ info.php แล้ว                 | ใช่|
+| ลบ info.php แล้ว                 | ใช่ |
 
 ### 3.2 ปัญหาที่พบและวิธีแก้ (บันทึกให้พนักงานคนต่อไป)
 
