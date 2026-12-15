@@ -135,19 +135,29 @@ https://shopee.co.th/product/0/this-page-does-not-exist-404
 
 ## ปัญหาที่ 4 งานหายเพราะไม่มีประวัติ
 
-- **ลิงก์ Repository:** <https://github.com/[ชื่อผู้ใช้]/itm231-lab01>
-- **จำนวน commit:** ...
+- **ลิงก์ Repository:** <https://github.com/[warunsiris68]/itm231-lab01>
+- **จำนวน commit:** 13
 
 ผลจาก `git log --oneline`:
 
-```text
-วางผลลัพธ์ที่นี่
+```
+e29fa10 (HEAD -> main, origin/main, origin/HEAD) 3.2
+1250b6c แก้กลุ่มเรียน
+1f5389d 0.01
+03155fe ืnow
+58649f6 new
+5c845bc 3.1
+d53d773 3.3
+54ca21a 0000
+23a38da Add files via upload
+7f8146d Add files via upload
+
 ```
 
 ตรวจตนเองก่อนส่ง:
 
-- [ ] ตั้ง `user.name` และ `user.email` ตรงกับบัญชี GitHub
-- [ ] commit อย่างน้อย 2 ครั้ง ข้อความสื่อความหมาย
+- [x] ตั้ง `user.name` และ `user.email` ตรงกับบัญชี GitHub
+- [x] commit อย่างน้อย 2 ครั้ง ข้อความสื่อความหมาย
 - [ ] push ขึ้น GitHub แล้ว เปิดลิงก์ในหน้าต่างไม่ระบุตัวตนได้
 - [ ] ไม่มีไฟล์ลับ เช่น `.env`
 
