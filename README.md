@@ -108,14 +108,14 @@ https://shopee.co.th/product/0/this-page-does-not-exist-404
 
 ### 3.1 ผลการเปิดบริการ
 
-![XAMPP Control Panel ที่ Apache และ MySQL เป็นสีเขียว](images/p3-xampp.png)
+![XAMPP Control Panel ที่ Apache และ MySQL เป็นสีเขียว](xampp.png)
 
 | รายการ | ผลที่ได้ |
 |--------|---------|
-| รุ่น PHP (จาก info.php)         | ... |
-| pdo_mysql                        | เปิด / ไม่เปิด |
-| mbstring                         | เปิด / ไม่เปิด |
-| ลบ info.php แล้ว                 | ใช่ / ยัง |
+| รุ่น PHP (จาก info.php)         | 8.2.12 |
+| pdo_mysql                        | เปิด|
+| mbstring                         | เปิด|
+| ลบ info.php แล้ว                 | ใช่|
 
 ### 3.2 ปัญหาที่พบและวิธีแก้ (บันทึกให้พนักงานคนต่อไป)
 
