@@ -108,7 +108,7 @@ https://shopee.co.th/product/0/this-page-does-not-exist-404
 
 ### 3.1 ผลการเปิดบริการ
 
-![XAMPP Control Panel ที่ Apache และ MySQL เป็นสีเขียว](xampp.png)
+![XAMPP Control Panel ที่ Apache และ MySQL เป็นสีเขียว](img/xampp.png)
 
 | รายการ | ผลที่ได้ |
 |--------|---------|
